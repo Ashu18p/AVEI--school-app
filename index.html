@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AVEI School - Excellence in Education</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <img src="../frontend images/avs logo.jpg" alt="AVEI Logo" class="school-logo">
+        <span class="school-name">AVEI</span>
+      </div>
+      <ul class="nav-menu">
+        <li class="nav-item"><a href="#home" class="nav-link active" data-page="home"><i class="fas fa-home"></i> Home</a></li>
+        <li class="nav-item"><a href="#students" class="nav-link" data-page="students"><i class="fas fa-users"></i> Students</a></li>
+        <li class="nav-item"><a href="#add-student" class="nav-link" data-page="add-student"><i class="fas fa-user-plus"></i> Add Student</a></li>
+        <li class="nav-item"><a href="#about" class="nav-link" data-page="about"><i class="fas fa-school"></i> About</a></li>
+        <li class="nav-item"><a href="#contact" class="nav-link" data-page="contact"><i class="fas fa-phone"></i> Contact</a></li>
+      </ul>
+      <div class="hamburger">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Home Page -->
+  <section id="home" class="page active">
+    <!-- Hero Section -->
+    <div class="hero">
+      <!-- Animated Particles -->
+      <div class="hero-particles">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+      </div>
+      <div class="hero-content">
+        <div class="hero-badge">Welcome to</div>
+        <h1 class="hero-title">AVEI <span class="highlight">School</span></h1>
+        <p class="hero-subtitle">Nurturing Excellence, Building Future Leaders</p>
+        <p class="hero-description">From Nursery to Class 12 - Where every child matters</p>
+        <div class="hero-buttons">
+          <a href="#add-student" class="btn btn-primary"><i class="fas fa-user-plus"></i> Enroll Now</a>
+          <a href="#students" class="btn btn-secondary"><i class="fas fa-search"></i> View Students</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="floating-shapes">
+          <div class="shape shape-1"></div>
+          <div class="shape shape-2"></div>
+          <div class="shape shape-3"></div>
+          <div class="shape shape-4"></div>
+        </div>
+        <div class="hero-icon">
+          <i class="fas fa-graduation-cap"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- Features Section -->
+    <div class="features">
+      <div class="container">
+        <h2 class="section-title">Why Choose AVEI?</h2>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="fas fa-book-reader"></i></div>
+            <h3>Quality Education</h3>
+            <p>Comprehensive curriculum from Nursery to Class 12 with focus on overall development.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+            <h3>Expert Faculty</h3>
+            <p>Experienced and dedicated teachers committed to student success.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon"><i class="fas fa-laptop-code"></i></div>
+            <h3>Modern Facilities</h3>
+            <p>State-of-the-art classrooms, labs, and technology integration.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon"><i class="fas fa-heart"></i></div>
+            <h3>Safe Environment</h3>
+            <p>Child-friendly campus with focus on safety and wellbeing.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats Section -->
+    <div class="stats">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item">
+            <div class="stat-number">500+</div>
+            <div class="stat-label">Students</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">50+</div>
+            <div class="stat-label">Teachers</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">15+</div>
+            <div class="stat-label">Classes</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">10+</div>
+            <div class="stat-label">Years Excellence</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Students List Page -->
+  <section id="students" class="page">
+    <div class="container">
+      <div class="page-header">
+        <h1 class="page-title"><i class="fas fa-users"></i> Student Directory</h1>
+        <p class="page-subtitle">View and manage all enrolled students</p>
+      </div>
+      <div class="students-controls">
+        <div class="search-box">
+          <i class="fas fa-search"></i>
+          <input type="text" id="searchInput" placeholder="Search students by name...">
+        </div>
+        <select id="classFilter" class="class-filter">
+          <option value="">All Classes</option>
+          <option value="Nursery">Nursery</option>
+          <option value="LKG">LKG</option>
+          <option value="UKG">UKG</option>
+          <option value="1">Class 1</option>
+          <option value="2">Class 2</option>
+          <option value="3">Class 3</option>
+          <option value="4">Class 4</option>
+          <option value="5">Class 5</option>
+          <option value="6">Class 6</option>
+          <option value="7">Class 7</option>
+          <option value="8">Class 8</option>
+          <option value="9">Class 9</option>
+          <option value="10">Class 10</option>
+          <option value="11">Class 11</option>
+          <option value="12">Class 12</option>
+        </select>
+      </div>
+      <div class="students-table-wrapper">
+        <table class="students-table">
+          <thead>
+            <tr>
+              <th><i class="fas fa-hashtag"></i> Roll No.</th>
+              <th><i class="fas fa-user"></i> Name</th>
+              <th><i class="fas fa-door-open"></i> Class</th>
+              <th><i class="fas fa-layer-group"></i> Section</th>
+              <th><i class="fas fa-phone"></i> Phone</th>
+              <th><i class="fas fa-map-marker-alt"></i> Address</th>
+              <th><i class="fas fa-calendar"></i> DOB</th>
+              <th><i class="fas fa-cogs"></i> Actions</th>
+            </tr>
+          </thead>
+          <tbody id="studentsTableBody">
+            <tr class="loading-row">
+              <td colspan="8"><div class="loading"><i class="fas fa-spinner fa-spin"></i> Loading students...</div></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div id="noStudents" class="no-students" style="display: none;">
+        <i class="fas fa-user-friends"></i>
+        <h3>No Students Found</h3>
+        <p>Start by adding your first student!</p>
+        <a href="#add-student" class="btn btn-primary">Add Student</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Add Student Page -->
+  <section id="add-student" class="page">
+    <div class="container">
+      <div class="page-header">
+        <h1 class="page-title"><i class="fas fa-user-plus"></i> Add New Student</h1>
+        <p class="page-subtitle">Enroll a new student in AVEI School</p>
+      </div>
+      <div class="form-container">
+        <form id="addStudentForm" class="student-form">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="name"><i class="fas fa-user"></i> Full Name *</label>
+              <input type="text" id="name" name="name" placeholder="Enter student name" required>
+            </div>
+            <div class="form-group">
+              <label for="class"><i class="fas fa-door-open"></i> Class *</label>
+              <select id="class" name="class" required>
+                <option value="">Select Class</option>
+                <option value="Nursery">Nursery</option>
+                <option value="LKG">LKG</option>
+                <option value="UKG">UKG</option>
+                <option value="1">Class 1</option>
+                <option value="2">Class 2</option>
+                <option value="3">Class 3</option>
+                <option value="4">Class 4</option>
+                <option value="5">Class 5</option>
+                <option value="6">Class 6</option>
+                <option value="7">Class 7</option>
+                <option value="8">Class 8</option>
+                <option value="9">Class 9</option>
+                <option value="10">Class 10</option>
+                <option value="11">Class 11</option>
+                <option value="12">Class 12</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="rollNumber"><i class="fas fa-hashtag"></i> Roll Number *</label>
+              <input type="number" id="rollNumber" name="rollNumber" placeholder="Enter roll number" required>
+            </div>
+            <div class="form-group">
+              <label for="section"><i class="fas fa-layer-group"></i> Section</label>
+              <select id="section" name="section">
+                <option value="A">Section A</option>
+                <option value="B">Section B</option>
+                <option value="C">Section C</option>
+                <option value="D">Section D</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="phone"><i class="fas fa-phone"></i> Phone</label>
+              <input type="tel" id="phone" name="phone" placeholder="Enter phone number">
+            </div>
+            <div class="form-group">
+              <label for="dateOfBirth"><i class="fas fa-calendar"></i> Date of Birth</label>
+              <input type="date" id="dateOfBirth" name="dateOfBirth">
+            </div>
+            <div class="form-group full-width">
+              <label for="address"><i class="fas fa-map-marker-alt"></i> Address</label>
+              <textarea id="address" name="address" rows="3" placeholder="Enter address"></textarea>
+            </div>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary"><i class="fas fa-save"></i> Add Student</button>
+            <button type="reset" class="btn btn-secondary"><i class="fas fa-redo"></i> Reset Form</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Page -->
+  <section id="about" class="page">
+    <div class="container">
+      <div class="page-header">
+        <h1 class="page-title"><i class="fas fa-school"></i> About AVEI School</h1>
+        <p class="page-subtitle">Building tomorrow's leaders since 2010</p>
+      </div>
+      <div class="about-content">
+        <div class="about-card">
+          <div class="about-icon"><i class="fas fa-lightbulb"></i></div>
+          <h3>Our Vision</h3>
+          <p>To provide quality education that nurtures curious minds and builds character, preparing students to become responsible global citizens.</p>
+        </div>
+        <div class="about-card">
+          <div class="about-icon"><i class="fas fa-bullseye"></i></div>
+          <h3>Our Mission</h3>
+          <p>To create a supportive learning environment that promotes academic excellence, critical thinking, and holistic development for students from Nursery to Class 12.</p>
+        </div>
+        <div class="about-card">
+          <div class="about-icon"><i class="fas fa-star"></i></div>
+          <h3>Our Values</h3>
+          <p>Integrity, Excellence, Innovation, Respect, and Community - the core principles that guide everything we do at AVEI.</p>
+        </div>
+      </div>
+      <div class="about-features">
+        <h2><i class="fas fa-check-circle"></i> Our Programs</h2>
+        <div class="programs-grid">
+          <div class="program-item">
+            <i class="fas fa-baby"></i>
+            <span>Early Education (Nursery - UKG)</span>
+          </div>
+          <div class="program-item">
+            <i class="fas fa-shapes"></i>
+            <span>Primary (Class 1 - 5)</span>
+          </div>
+          <div class="program-item">
+            <i class="fas fa-flask"></i>
+            <span>Middle School (Class 6 - 8)</span>
+          </div>
+          <div class="program-item">
+            <i class="fas fa-microscope"></i>
+            <span>High School (Class 9 - 10)</span>
+          </div>
+          <div class="program-item">
+            <i class="fas fa-graduation-cap"></i>
+            <span>Higher Secondary (Class 11 - 12)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Page -->
+  <section id="contact" class="page">
+    <div class="container">
+      <div class="page-header">
+        <h1 class="page-title"><i class="fas fa-phone"></i> Contact Us</h1>
+        <p class="page-subtitle">We'd love to hear from you</p>
+      </div>
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="contact-details">
+              <h3>Address</h3>
+              <p>AVEI School<br>123 Education Lane<br>Learning City, LC 12345</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+            <div class="contact-details">
+              <h3>Phone</h3>
+              <p>+1 (555) 123-4567<br>+1 (555) 987-6543</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div class="contact-details">
+              <h3>Email</h3>
+              <p>info@aveischool.edu<br>admissions@aveischool.edu</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-clock"></i></div>
+            <div class="contact-details">
+              <h3>Office Hours</h3>
+              <p>Mon - Fri: 8:00 AM - 4:00 PM<br>Sat: 9:00 AM - 1:00 PM</p>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrapper">
+          <form class="contact-form">
+            <h3>Send us a Message</h3>
+            <div class="form-group">
+              <label>Your Name</label>
+              <input type="text" placeholder="Enter your name">
+            </div>
+            <div class="form-group">
+              <label>Your Email</label>
+              <input type="email" placeholder="Enter your email">
+            </div>
+            <div class="form-group">
+              <label>Message</label>
+              <textarea rows="5" placeholder="How can we help you?"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Edit Student Modal -->
+  <div id="editModal" class="modal">
+    <div class="modal-content">
+      <span class="modal-close">&times;</span>
+      <h2><i class="fas fa-edit"></i> Edit Student</h2>
+      <form id="editStudentForm">
+        <input type="hidden" id="editId">
+        <div class="form-group">
+          <label>Full Name *</label>
+          <input type="text" id="editName" required>
+        </div>
+        <div class="form-group">
+          <label>Class *</label>
+          <select id="editClass" required>
+            <option value="Nursery">Nursery</option>
+            <option value="LKG">LKG</option>
+            <option value="UKG">UKG</option>
+            <option value="1">Class 1</option>
+            <option value="2">Class 2</option>
+            <option value="3">Class 3</option>
+            <option value="4">Class 4</option>
+            <option value="5">Class 5</option>
+            <option value="6">Class 6</option>
+            <option value="7">Class 7</option>
+            <option value="8">Class 8</option>
+            <option value="9">Class 9</option>
+            <option value="10">Class 10</option>
+            <option value="11">Class 11</option>
+            <option value="12">Class 12</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Roll Number *</label>
+          <input type="number" id="editRollNumber" required>
+        </div>
+        <div class="form-group">
+          <label>Section</label>
+          <select id="editSection">
+            <option value="A">Section A</option>
+            <option value="B">Section B</option>
+            <option value="C">Section C</option>
+            <option value="D">Section D</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Phone</label>
+          <input type="tel" id="editPhone">
+        </div>
+        <div class="form-group">
+          <label>Date of Birth</label>
+          <input type="date" id="editDateOfBirth">
+        </div>
+        <div class="form-group">
+          <label>Address</label>
+          <textarea id="editAddress" rows="2"></textarea>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary"><i class="fas fa-save"></i> Update</button>
+          <button type="button" class="btn btn-secondary modal-cancel">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast"></div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>AVEI School</h3>
+          <p>Excellence in Education</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#students">Students</a></li>
+            <li><a href="#add-student">Add Student</a></li>
+            <li><a href="#about">About</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Contact</h4>
+          <ul>
+            <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+            <li><i class="fas fa-envelope"></i> info@aveischool.edu</li>
+            <li><i class="fas fa-map-marker-alt"></i> 123 Education Lane</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 AVEI School. All Rights Reserved. Made with <i class="fas fa-heart"></i> for Education</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+
